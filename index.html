@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    .login-container { width: 300px; margin: auto; }
+    input { display: block; width: 100%; margin: 10px 0; padding: 8px; }
+    img { width: 200px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" id="username" />
+    <input type="password" placeholder="Password" id="password" />
+    <button onclick="login()">Login</button>
+   <img src="your-image.avif" alt="Welcome Image" />
+  </div>
+  <script>
+    function login() {
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      if(user && pass) {
+        alert('Logged in as ' + user);
+      } else {
+        alert('Please enter username and password');
+      }
+    }
+  </script>
+</body>
+</html>
